@@ -1,0 +1,13 @@
+spring:
+  redis:
+    host: redis
+    port: 6379
+
+kafka:
+  bootstrap-servers: kafka:9092
+
+integration:
+  crm:
+    base-url: http://crm-mock:8080
+  inventory:
+    base-url: http://inventory-mock:8080

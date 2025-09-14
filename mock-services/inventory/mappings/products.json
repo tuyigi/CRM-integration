@@ -1,0 +1,51 @@
+{
+  "mappings": [
+    {
+      "request": {
+        "method": "GET",
+        "url": "/products"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": [
+          {
+            "product_id": "PROD-001",
+            "name": "Wireless Bluetooth Headphones",
+            "description": "High-quality",
+            "category": "Electronics",
+            "stock_level": 150,
+            "price": 199.99,
+            "vendor": "TechCorp",
+            "active": true,
+            "updated_at": "2024-01-15T16:30:00Z"
+          },
+          {
+            "product_id": "PROD-002",
+            "name": "Cotton T-Shirt",
+            "description": "Comfortable",
+            "category": "Clothing",
+            "stock_level": 500,
+            "price": 29.99,
+            "vendor": "EcoWear",
+            "active": true,
+            "updated_at": "2024-01-16T12:15:00Z"
+          },
+          {
+            "product_id": "PROD-003",
+            "name": "Water Bottle",
+            "description": "water bottle",
+            "category": "Home & Garden",
+            "stock_level": 75,
+            "price": 24.99,
+            "vendor": "HydroPlus",
+            "active": true,
+            "updated_at": "2024-01-17T08:20:00Z"
+          }
+        ]
+      }
+    }
+  ]
+}

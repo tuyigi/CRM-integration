@@ -1,0 +1,55 @@
+{
+  "mappings": [
+    {
+      "request": {
+        "method": "POST",
+        "url": "/analytics/data"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": "success",
+          "records_processed": "{{jsonPath request.body '$.records.length'}}",
+          "timestamp": "{{now}}"
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "POST", 
+        "url": "/analytics/upload"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "status": "success",
+          "upload_method": "csv",
+          "timestamp": "{{now}}"
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "GET",
+        "url": "/analytics/data"
+      },
+      "response": {
+        "status": 200,
+        "headers": {
+          "Content-Type": "application/json"
+        },
+        "jsonBody": {
+          "total_records": 1247,
+          "last_updated": "{{now}}",
+          "processing_status": "active"
+        }
+      }
+    }
+  ]
+}
